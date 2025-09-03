@@ -1,22 +1,4 @@
-**This Repo contains the code which are covered in the namaste-react course by akshay saini.**
-
-
-**Parcel**
-- Dev server
-- Hot Module Reloading
-- Diagnostics
-- Multi Core - it uses all the modern hardware of your machine
-- Reliable Caching
-- Lazy dev builds
-- Automatic production optimization
-    - Tree Shaking - removing dead code
-    - Minification
-    - Image Optimization
-    - Compression
-    - Code Splitting
-    - Content Hashing
-- Ship for any target
-    - Transpilation
-    - Differential bundling
-    - Workers
-    - Libraries
+Local Bites- A Food ordering Website |
+https://66eecbd1ae905e65979e3795--glowing-starburst-d42187.netlify.app/
+This website integrates Swiggy's Live API to provide real-time information about restaurants and dishes, enabling users to explore, select, and order their preferred meals
+Tech stacks: React Js, Typescript, Redux toolkit, Tailwind CSS
